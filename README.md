@@ -4,6 +4,7 @@ A robust, functional Library Management System currently in active development. 
 ---
 
 ##Live : https://rafealikhan.github.io/Library-Management/
+<img width="1867" height="277" alt="image" src="https://github.com/user-attachments/assets/092028f7-aec2-4f3c-8807-ff827e5daf3f" />
 
 ---
 
